@@ -1,2 +1,2 @@
 # On Air
-The game we made in international women's day game jam. Flight sim, or is it?
+The game we made in IWG (International Women's Day Game Jam). Flight sim, or is it?
